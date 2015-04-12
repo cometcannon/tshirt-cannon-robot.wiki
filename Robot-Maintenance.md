@@ -8,7 +8,7 @@
 
 ##Replacement
 
-##Life Time
+##Expected Life Time
 
 ##Storing
 
